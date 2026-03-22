@@ -1,0 +1,5 @@
+interface:
+  display_name: "换一种说法"
+  short_description: "先选 1 或 2，再把尴尬直白的话改得高级又有反差"
+  brand_color: "#7C3F00"
+  default_prompt: "使用 $elevated-rephrase-skill，让我先在 1 极简 和 2 电影台词 里选一种，再把一句很直白的话改写成更高级的说法。"
